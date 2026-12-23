@@ -2,8 +2,17 @@
 <html lang="el">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ελληνικός Εμφύλιος | Χρονογραμμή</title><link rel="stylesheet" href="style.css"></head>
 <body>
-<header><h1>Ελληνικός Εμφύλιος</h1><p>Ιστορική χρονογραμμή 1946–1949</p></header>
-<main><div class="toolbar"><label for="jump">Μετάβαση στο έτος</label><select id="jump"><option value="1946">1946</option><option value="1947">1947</option><option value="1948">1948</option><option value="1949">1949</option></select><span>Κύλιση οριζόντια για τους μήνες →</span></div><div class="scroll" id="scroll" tabindex="0" aria-label="Οριζόντια χρονογραμμή"><div class="timeline" id="timeline"></div></div><p class="hint">Επίλεξε ένα γεγονός για να διαβάσεις το αρχείο σημειώσεων.</p></main>
+<header><h1>Ελληνικός Εμφύλιος</h1><p>Ιστορική χρονογραμμή 1944–1949</p></header>
+<main><div class="toolbar"><label for="jump">Μετάβαση στο έτος</label>
+<select id="jump">
+<option value="1944">1944</option>
+    <option value="1945">1945</option>
+    <option value="1946">1946</option>
+    <option value="1947">1947</option>
+    <option value="1948">1948</option>
+    <option value="1949">1949</option>
+</select>
+<span>Κύλιση οριζόντια για τους μήνες →</span></div><div class="scroll" id="scroll" tabindex="0" aria-label="Οριζόντια χρονογραμμή"><div class="timeline" id="timeline"></div></div><p class="hint">Επίλεξε ένα γεγονός για να διαβάσεις το αρχείο σημειώσεων.</p></main>
 <dialog id="notes"><div class="dialog-head"><div><div id="note-date" class="note-date"></div><h2 id="note-title"></h2></div><button id="close" type="button" aria-label="Κλείσιμο">✕</button></div><iframe id="note-frame" title="Κείμενο γεγονότος"></iframe><p class="note-help">Το κείμενο προέρχεται από το αντίστοιχο αρχείο .txt και δεν επεξεργάζεται εδώ.</p></dialog>
 <script src="events.js"></script><script src="script.js"></script>
 </body></html>

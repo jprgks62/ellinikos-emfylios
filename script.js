@@ -39,7 +39,7 @@
     (byMonth.get(key)||[]).forEach(e=>items.append(eventButton(e)));
     cell.append(items); timeline.append(cell);
   }
-  const before=events.filter(e=>e.date<'1946-01-01');
+  const before=events.filter(e=>e.date<'1944-01-01');
   const after=events.filter(e=>e.date>'1949-12-31');
   function addOutside(list,label) {
     const cell=document.createElement('section');cell.className='month special';
@@ -47,8 +47,8 @@
     const dot=document.createElement('div');dot.className='dot';cell.append(dot);
     const items=document.createElement('div');items.className='items';list.forEach(e=>items.append(eventButton(e)));cell.append(items);timeline.append(cell);
   }
-  if(before.length)addOutside(before,'Πριν από το 1946');
-  for(let year=1946;year<=1949;year++){
+  if(before.length)addOutside(before,'Πριν από το 1944');
+  for(let year=1944;year<=1949;year++){
     for(let month=1;month<=12;month++){
       const key=`${year}-${String(month).padStart(2,'0')}`;
       addCell(key,`${months[month-1]} ${year}`,month===1?`year-${year}`:null);
