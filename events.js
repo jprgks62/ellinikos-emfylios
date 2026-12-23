@@ -1,11 +1,8 @@
 // Προσθέτεις γεγονότα ΜΟΝΟ εδώ. Η σειρά καταχώρισης δεν έχει σημασία.
 // date: YYYY-MM-DD (έγκυρη ημερομηνία), title: τίτλος, notepad: διαδρομή .txt
 const EVENTS = [
-//  { date: "1949-08-01", title: "Ενδεικτικό γεγονός 1949", notepad: "notepads/1949-example.txt" },
+
   { date: "1943-12-31", title: "Εισαγωγή στην περίοδο", notepad: "notepads/before.txt" },
-//  { date: "1948-08-01", title: "Ενδεικτικό γεγονός 1948", notepad: "notepads/1948-example.txt" },
-//  { date: "1950-01-01", title: "Καταληκτικό γεγονός", notepad: "notepads/after.txt" },
-//  { date: "1947-06-15", title: "Δοκιμαστκό γεγονός", notepad: "notepads/test1947.txt" }
 
   { date: "1944-03-10", title: "Ίδρυση της ΠΕΕΑ", notepad: "notepads/1944-03-10_peea.txt" },
   { date: "1944-05-20", title: "Διάσκεψη του Λιβάνου", notepad: "notepads/1944-05-20_livanos.txt" },
@@ -32,5 +29,14 @@ const EVENTS = [
   { date: "1946-12-19", title: "Απόφαση 15 του ΟΗΕ", notepad: "notepads/1946-12-19_ohe.txt" },
   { date: "1946-12-27", title: "Ονομασία Δημοκρατικός Στρατός Ελλάδας", notepad: "notepads/1946-12-27_dse.txt" },
   { date: "1950-01-01", title: "Καταληκτικό γεγονός", notepad: "notepads/after.txt" },
+
+  { date: "1947-02-21", title: "Η Βρετανία δηλώνει αδυναμία συνέχισης της βοήθειας", notepad: "notepads/1947-02-21_vretaniki_voitheia.txt" },
+  { date: "1947-03-12", title: "Εξαγγελία του Δόγματος Τρούμαν", notepad: "notepads/1947-03-12_dogma_truman.txt" },
+  { date: "1947-04-01", title: "Μεγάλες κυβερνητικές εκκαθαριστικές επιχειρήσεις", notepad: "notepads/1947-04-01_therines_epixeiriseis.txt" },
+  { date: "1947-05-22", title: "Αμερικανικός νόμος βοήθειας προς Ελλάδα και Τουρκία", notepad: "notepads/1947-05-22_amerikaniki_voitheia.txt" },
+  { date: "1947-09-07", title: "Κυβέρνηση συνεργασίας υπό τον Θεμιστοκλή Σοφούλη", notepad: "notepads/1947-09-07_sofoulis.txt" },
+  { date: "1947-10-21", title: "Απόφαση 109 (II) της Γενικής Συνέλευσης του ΟΗΕ", notepad: "notepads/1947-10-21_ohe.txt" },
+  { date: "1947-12-24", title: "Συγκρότηση Προσωρινής Δημοκρατικής Κυβέρνησης", notepad: "notepads/1947-12-24_prosorini_kyvernisi.txt" },
+  { date: "1947-12-27", title: "Αναγκαστικός Νόμος 509: το ΚΚΕ και το ΕΑΜ εκτός νόμου", notepad: "notepads/1947-12-27_nomos_509.txt" },
 
 ];
