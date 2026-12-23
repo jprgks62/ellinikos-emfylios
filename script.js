@@ -39,7 +39,7 @@
     (byMonth.get(key)||[]).forEach(e=>items.append(eventButton(e)));
     cell.append(items); timeline.append(cell);
   }
-  const before=events.filter(e=>e.date<'1943-01-01');
+  const before=events.filter(e=>e.date<'1944-01-01');
   const after=events.filter(e=>e.date>'1949-12-31');
   function addOutside(list,label) {
     const cell=document.createElement('section');cell.className='month special';
