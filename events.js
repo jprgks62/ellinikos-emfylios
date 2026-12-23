@@ -39,4 +39,20 @@ const EVENTS = [
   { date: "1947-12-24", title: "Συγκρότηση Προσωρινής Δημοκρατικής Κυβέρνησης", notepad: "notepads/1947-12-24_prosorini_kyvernisi.txt" },
   { date: "1947-12-27", title: "Αναγκαστικός Νόμος 509: το ΚΚΕ και το ΕΑΜ εκτός νόμου", notepad: "notepads/1947-12-27_nomos_509.txt" },
 
+  { date: "1948-03-01", title: "Μετακινήσεις παιδιών από τις εμπόλεμες περιοχές", notepad: "notepads/1948-03-01_paidia.txt" },
+  { date: "1948-05-01", title: "Δολοφονία του υπουργού Δικαιοσύνης Χρήστου Λαδά", notepad: "notepads/1948-05-01_ladas.txt" },
+  { date: "1948-06-14", title: "Έναρξη της επιχείρησης «Κορωνίς» στον Γράμμο", notepad: "notepads/1948-06-14_koronis.txt" },
+  { date: "1948-06-28", title: "Ρήξη Τίτο και Στάλιν", notepad: "notepads/1948-06-28_tito_stalin.txt" },
+  { date: "1948-08-20", title: "Απαγκίστρωση του ΔΣΕ από τον Γράμμο προς το Βίτσι", notepad: "notepads/1948-08-20_grammos_vitsi.txt" },
+  { date: "1948-09-09", title: "Μάχες στο Μάλι Μάδι", notepad: "notepads/1948-09-09_mali_madi.txt" },
+
+  { date: "1949-01-21", title: "Κατάληψη του Καρπενησίου από τον ΔΣΕ", notepad: "notepads/1949-01-21_karpenisi.txt" },
+  { date: "1949-01-30", title: "5η Ολομέλεια της Κεντρικής Επιτροπής του ΚΚΕ", notepad: "notepads/1949-01-30_kke_olomeleia.txt" },
+  { date: "1949-02-12", title: "Μάχη της Φλώρινας", notepad: "notepads/1949-02-12_florina.txt" },
+  { date: "1949-07-10", title: "Ανακοίνωση Τίτο για το κλείσιμο των συνόρων", notepad: "notepads/1949-07-10_tito_synora.txt" },
+  { date: "1949-08-02", title: "Έναρξη της επιχείρησης «Πυρσός»", notepad: "notepads/1949-08-02_pyrsos.txt" },
+  { date: "1949-08-16", title: "Πτώση των θέσεων του ΔΣΕ στο Βίτσι", notepad: "notepads/1949-08-16_vitsi.txt" },
+  { date: "1949-08-30", title: "Τελικές μάχες στον Γράμμο και στρατιωτική ήττα του ΔΣΕ", notepad: "notepads/1949-08-30_grammos.txt" },
+  { date: "1949-10-16", title: "Ανακοίνωση του ΚΚΕ για παύση των ένοπλων επιχειρήσεων", notepad: "notepads/1949-10-16_paysi.txt" }
+
 ];
