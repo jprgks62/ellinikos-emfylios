@@ -15,6 +15,15 @@ const EVENTS = [
   { date: "1944-12-03", title: "Διαδήλωση και αιματοχυσία στο Σύνταγμα", notepad: "notepads/1944-12-03_syntagma.txt" },
   { date: "1944-12-04", title: "Κλιμάκωση των Δεκεμβριανών", notepad: "notepads/1944-12-04_dekemvriana.txt" },
 
+  { date: "1945-01-03", title: "Ανάληψη της πρωθυπουργίας από τον Νικόλαο Πλαστήρα", notepad: "notepads/1945-01-03_plastiras.txt" },
+  { date: "1945-01-11", title: "Ανακωχή και τέλος των μαχών των Δεκεμβριανών", notepad: "notepads/1945-01-11_anakohi.txt" },
+  { date: "1945-02-12", title: "Υπογραφή της Συμφωνίας της Βάρκιζας", notepad: "notepads/1945-02-12_varkiza.txt" },
+  { date: "1945-02-28", title: "Αφοπλισμός και αποστράτευση του ΕΛΑΣ", notepad: "notepads/1945-02-28_afoplismos.txt" },
+  { date: "1945-03-01", title: "Κλιμάκωση της «Λευκής Τρομοκρατίας»", notepad: "notepads/1945-03-01_lefki_tromokratia.txt" },
+  { date: "1945-05-29", title: "Επιστροφή του Νίκου Ζαχαριάδη στην Αθήνα", notepad: "notepads/1945-05-29_zachariadis.txt" },
+  { date: "1945-06-16", title: "Θάνατος του Άρη Βελουχιώτη", notepad: "notepads/1945-06-16_velouchiotis.txt" },
+  { date: "1945-10-01", title: "7ο Συνέδριο του ΚΚΕ", notepad: "notepads/1945-10-01_7o_synedrio.txt" },
+
   { date: "1946-02-12", title: "2η Ολομέλεια του ΚΚΕ", notepad: "notepads/1946-02-12_olomeleia.txt" },
   { date: "1946-03-30", title: "Επίθεση στο Λιτόχωρο", notepad: "notepads/1946-03-30_litochoro.txt" },
   { date: "1946-03-31", title: "Βουλευτικές εκλογές και αποχή της Αριστεράς", notepad: "notepads/1946-03-31_ekloges.txt" },
