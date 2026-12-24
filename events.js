@@ -4,6 +4,13 @@ const EVENTS = [
 
   { date: "1943-12-31", title: "Εισαγωγή στην περίοδο", notepad: "notepads/before.txt" },
 
+  { date: "1944-01-01", title: "Συγκρούσεις ΕΛΑΣ και ΕΔΕΣ στις αρχές του 1944", notepad: "notepads/1944-01-01_sygkrouseis_elas_edes.txt" },
+  { date: "1944-02-19", title: "Αρχίζουν οι διαπραγματεύσεις στο Μυρόφυλλο", notepad: "notepads/1944-02-19_myrofylo_diapragmatefseis.txt" },
+  { date: "1944-02-29", title: "Η Συμφωνία Μυροφύλλου–Πλάκας", notepad: "notepads/1944-02-29_symfonia_plakas.txt" },
+  { date: "1944-04-25", title: "Εκλογές για το Εθνικό Συμβούλιο της ΠΕΕΑ", notepad: "notepads/1944-04-25_ekloges_peea.txt" },
+  { date: "1944-05-14", title: "Συνεδριάζει το Εθνικό Συμβούλιο στους Κορυσχάδες", notepad: "notepads/1944-05-14_ethniko_symvoulio_koryschades.txt" },
+  { date: "1944-09-26", title: "Η Συμφωνία της Καζέρτας", notepad: "notepads/1944-09-26_symfonia_kazertas.txt" },
+
   { date: "1944-03-10", title: "Ίδρυση της ΠΕΕΑ", notepad: "notepads/1944-03-10_peea.txt" },
   { date: "1944-05-20", title: "Διάσκεψη του Λιβάνου", notepad: "notepads/1944-05-20_livanos.txt" },
   { date: "1944-09-26", title: "Συμφωνία της Καζέρτας", notepad: "notepads/1944-09-26_kazerta.txt" },
