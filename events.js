@@ -11,6 +11,8 @@ const EVENTS = [
   { date: "1944-04-25", title: "Εκλογές για το Εθνικό Συμβούλιο της ΠΕΕΑ", notepad: "notepads/1944-04-25_ekloges_peea.txt" },
   { date: "1944-05-14", title: "Συνεδριάζει το Εθνικό Συμβούλιο στους Κορυσχάδες", notepad: "notepads/1944-05-14_ethniko_symvoulio_koryschades.txt" },
   { date: "1944-05-20", title: "Διάσκεψη του Λιβάνου", notepad: "notepads/1944-05-20_livanos.txt" },
+  { date: "1944-09-13",  title: "Μάχη του Μελιγαλά και εκτελέσεις αιχμαλώτων",  notepad:
+ "notepads/1944-09-13_meligalas.txt"},
   { date: "1944-09-26", title: "Η Συμφωνία της Καζέρτας", notepad: "notepads/1944-09-26_symfonia_kazertas.txt" },
 
 //  { date: "1944-09-26", title: "Συμφωνία της Καζέρτας", notepad: "notepads/1944-09-26_kazerta.txt" },
