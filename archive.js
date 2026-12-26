@@ -2,6 +2,8 @@
 // Αν ένα όνομα αρχείου διαφέρει, αλλάζουμε μόνο την τιμή notepad.
 const ARCHIVE = {
   organizations: [
+    { title: 'ΕΑΜ / ΕΛΑΣ',  detail: 'Εθνικό Απελευθερωτικό Μέτωπο – Ελληνικός Λαϊκός Απελευθερωτικός Στρατός',
+      notepad: 'notepads/eam_elas_istoria.txt'},
     { title: 'ΕΔΕΣ', detail: 'Αντιστασιακή οργάνωση', notepad: 'notepads/edes_istoria.txt' },
     { title: 'ΕΚΚΑ', detail: 'Εθνική και Κοινωνική Απελευθέρωση', notepad: 'notepads/ekka.txt' },
     { title: 'ΠΕΑΝ', detail: 'Πανελλήνιος Ένωσις Αγωνιζομένων Νέων', notepad: 'notepads/pean_istoria.txt' },
