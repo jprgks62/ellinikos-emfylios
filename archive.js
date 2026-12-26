@@ -4,24 +4,28 @@ const ARCHIVE = {
   organizations: [
     { title: 'ΕΑΜ / ΕΛΑΣ',  detail: 'Εθνικό Απελευθερωτικό Μέτωπο – Ελληνικός Λαϊκός Απελευθερωτικός Στρατός',
       notepad: 'notepads/ΕΑΜ–ΕΛΑΣ.txt'},
-    { title: 'ΕΔΕΣ', detail: 'Αντιστασιακή οργάνωση', notepad: 'notepads/edes_istoria.txt' },
-    { title: 'ΕΚΚΑ', detail: 'Εθνική και Κοινωνική Απελευθέρωση', notepad: 'notepads/ekka.txt' },
-    { title: 'ΠΕΑΝ', detail: 'Πανελλήνιος Ένωσις Αγωνιζομένων Νέων', notepad: 'notepads/pean_istoria.txt' },
-    { title: 'ΡΑΝ', detail: 'Αντιστασιακή οργάνωση', notepad: 'notepads/ran_istoria.txt' },
-    { title: 'Ιερά Ταξιαρχία', detail: 'Αντιστασιακή οργάνωση', notepad: 'notepads/iera_taxiarchia_istoria.txt' },
-    { title: 'Όμηρος', detail: 'Εθνική Οργάνωση Πληροφοριών', notepad: 'notepads/omiros_istoria.txt' },
-    { title: 'Εθνική Δράση', detail: 'Αντιστασιακή οργάνωση', notepad: 'notepads/ethniki_drasi_istoria.txt' },
-    { title: 'ΕΟΚ', detail: 'Εθνική Οργάνωση Κρήτης', notepad: 'notepads/eok_istoria.txt' },
-    { title: 'ΥΒΕ / ΠΑΟ', detail: 'Οργανώσεις της Μακεδονίας', notepad: 'notepads/yve_pao_istoria.txt' }
+    { title: 'ΕΔΕΣ', detail: 'Αντιστασιακή οργάνωση', notepad: 'notepads/ΕΔΕΣ.txt' },
+    { title: 'ΕΚΚΑ', detail: 'Εθνική και Κοινωνική Απελευθέρωση', notepad: 'notepads/ΕΚΚΑ.txt' },
+    { title: 'ΠΕΑΝ', detail: 'Πανελλήνιος Ένωσις Αγωνιζομένων Νέων', notepad: 'notepads/ΠΕΑΝ.txt' },
+    { title: 'Ρ.Α.Ν.', detail: 'Αντιστασιακή οργάνωση', notepad: 'notepads/Ρ.Α.Ν.txt' },
+    { title: 'Ιερά Ταξιαρχία', detail: 'Αντιστασιακή οργάνωση', notepad: 'notepads/Ιερά Ταξιαρχία.txt' },
+    { title: 'Όμηρος', detail: 'Εθνική Οργάνωση Πληροφοριών', notepad: 'notepads/Όμηρος.txt' },
+    { title: 'Εθνική Δράση', detail: 'Αντιστασιακή οργάνωση', notepad: 'notepads/Εθνική Δράση.txt' },
+    { title: 'ΕΟΚ', detail: 'Εθνική Οργάνωση Κρήτης', notepad: 'notepads/ΕΟΚ.txt' },
+    { title: 'ΥΒΕ / ΠΑΟ', detail: 'Οργανώσεις της Μακεδονίας', notepad: 'notepads/ΥΒΕ_ΠΑΟ.txt' }
+    { title: 'Οργάνωση Χ', detail: 'Οργανώσεις της Μακεδονίας', notepad: 'notepads/Οργάνωση Χ.txt' }
   ],
   people: [
-    { title: 'Άρης Βελουχιώτης', detail: 'Βιογραφία', notepad: 'notepads/aris_velouchiotis_biografia.txt' },
-    { title: 'Μάρκος Βαφειάδης', detail: 'Βιογραφία', notepad: 'notepads/markos_vafiadis_biografia_diorthomeni.txt' },
-    { title: 'Δημήτριος Ψαρρός', detail: 'Βιογραφία', notepad: 'notepads/psarros.txt' }
+    { title: 'Άρης Βελουχιώτης', detail: 'Βιογραφία', notepad: 'notepads/Άρης Βελουχιώτης.txt' },
+    { title: 'Μάρκος Βαφειάδης', detail: 'Βιογραφία', notepad: 'notepads/Μάρκος Βαφειάδης.txt' },
+    { title: 'Δημήτριος Ψαρρός', detail: 'Βιογραφία', notepad: 'notepads/Ψαρρός.txt' }
+    { title: 'Αντών Τσαούς', detail: 'Βιογραφία', notepad: 'notepads/Αντων Τσαους.txt' }
+    { title: 'Γεώργιος Γρίβας', detail: 'Βιογραφία', notepad: 'notepads/Γεωργιος Γρίβας.txt' }
+
   ],
   topics: [
-    { title: 'Δοσίλογοι', detail: 'Ο δοσιλογισμός στην Ελλάδα, 1941–1949', notepad: 'notepads/dosilogismos_ellada_1941_1949.txt' },
-    { title: 'Σοβιετική Ένωση και Ελληνικός Εμφύλιος 1944–1949', detail: 'Ο ρόλος και η στάση της Σοβιετικής Ένωσης ανά έτος', notepad: 'notepads/sovietiki_enosi_ellinikos_emfylios_1944_1949.txt' }
+    { title: 'Δοσιλογισμός', detail: 'Ο δοσιλογισμός στην Ελλάδα, 1941–1949', notepad: 'notepads/Δοσιλογισμός.txt' },
+    { title: 'Σοβιετική Ένωση και Ελληνικός Εμφύλιος 1944–1949', detail: 'Ο ρόλος και η στάση της Σοβιετικής Ένωσης ανά έτος', notepad: 'notepads/Σοβιετική Ένωση και Ελληνικός Εμφύλιος.txt' }
   ],
   sources: [
     { title: 'Βιβλιογραφία – Ιστορικές Πηγές', detail: 'Βιβλιογραφία της ιστοσελίδας', notepad: 'notepads/vivliografia_ellinikou_emfyliou.txt' }
