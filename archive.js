@@ -7,7 +7,7 @@ const ARCHIVE = {
     { title: 'ΕΔΕΣ', detail: 'Αντιστασιακή οργάνωση', notepad: 'notepads/ΕΔΕΣ.txt' },
     { title: 'ΕΚΚΑ', detail: 'Εθνική και Κοινωνική Απελευθέρωση', notepad: 'notepads/ΕΚΚΑ.txt' },
     { title: 'ΠΕΑΝ', detail: 'Πανελλήνιος Ένωσις Αγωνιζομένων Νέων', notepad: 'notepads/ΠΕΑΝ.txt' },
-    { title: 'Ρ.Α.Ν.', detail: 'Αντιστασιακή οργάνωση', notepad: 'notepads/Ρ.Α.Ν.txt' },
+    { title: 'Ρ.Α.Ν.', detail: 'Αντιστασιακή οργάνωση', notepad: 'notepads/Ρ.Α.Ν..txt' },
     { title: 'Ιερά Ταξιαρχία', detail: 'Αντιστασιακή οργάνωση', notepad: 'notepads/Ιερά Ταξιαρχία.txt' },
     { title: 'Όμηρος', detail: 'Εθνική Οργάνωση Πληροφοριών', notepad: 'notepads/Όμηρος.txt' },
     { title: 'Εθνική Δράση', detail: 'Αντιστασιακή οργάνωση', notepad: 'notepads/Εθνική Δράση.txt' },
