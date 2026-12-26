@@ -12,7 +12,15 @@
     const d = new Date(Date.UTC(y, month - 1, day));
     return d.getUTCFullYear() === y && d.getUTCMonth() === month - 1 && d.getUTCDate() === day;
   }
-  function validNotepad(path) { return typeof path === 'string' && /^notepads\/[\w./-]+\.txt$/i.test(path) && !path.includes('..'); }
+function validNotepad(path) {
+  return typeof path === 'string' &&
+    path.startsWith('notepads/') &&
+    path.endsWith('.txt') &&
+    !path.includes('..') &&
+    !path.includes('\\') &&
+    !path.includes('?') &&
+    !path.includes('#');
+}
   const events = EVENTS.filter(e => {
     const valid = validDate(e.date) && typeof e.title === 'string' && validNotepad(e.notepad);
     if (!valid) console.warn('Παραλείφθηκε μη έγκυρο γεγονός:', e);
@@ -79,4 +87,5 @@
       b.append(title,detail); b.addEventListener('click',()=>openNote(entry)); list.append(b);
     });
   });
+  document.getElementById('bibliography-button').addEventListener('click', () => openNote(ARCHIVE.sources[0]));
 })();
