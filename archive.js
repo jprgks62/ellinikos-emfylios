@@ -12,14 +12,14 @@ const ARCHIVE = {
     { title: 'Όμηρος', detail: 'Εθνική Οργάνωση Πληροφοριών', notepad: 'notepads/Όμηρος.txt' },
     { title: 'Εθνική Δράση', detail: 'Αντιστασιακή οργάνωση', notepad: 'notepads/Εθνική Δράση.txt' },
     { title: 'ΕΟΚ', detail: 'Εθνική Οργάνωση Κρήτης', notepad: 'notepads/ΕΟΚ.txt' },
-    { title: 'ΥΒΕ / ΠΑΟ', detail: 'Οργανώσεις της Μακεδονίας', notepad: 'notepads/ΥΒΕ_ΠΑΟ.txt' }
+    { title: 'ΥΒΕ / ΠΑΟ', detail: 'Οργανώσεις της Μακεδονίας', notepad: 'notepads/ΥΒΕ_ΠΑΟ.txt' },
     { title: 'Οργάνωση Χ', detail: 'Οργανώσεις της Μακεδονίας', notepad: 'notepads/Οργάνωση Χ.txt' }
   ],
   people: [
     { title: 'Άρης Βελουχιώτης', detail: 'Βιογραφία', notepad: 'notepads/Άρης Βελουχιώτης.txt' },
     { title: 'Μάρκος Βαφειάδης', detail: 'Βιογραφία', notepad: 'notepads/Μάρκος Βαφειάδης.txt' },
-    { title: 'Δημήτριος Ψαρρός', detail: 'Βιογραφία', notepad: 'notepads/Ψαρρός.txt' }
-    { title: 'Αντών Τσαούς', detail: 'Βιογραφία', notepad: 'notepads/Αντων Τσαους.txt' }
+    { title: 'Δημήτριος Ψαρρός', detail: 'Βιογραφία', notepad: 'notepads/Ψαρρός.txt' },
+    { title: 'Αντών Τσαούς', detail: 'Βιογραφία', notepad: 'notepads/Αντων Τσαους.txt' },
     { title: 'Γεώργιος Γρίβας', detail: 'Βιογραφία', notepad: 'notepads/Γεωργιος Γρίβας.txt' }
 
   ],
