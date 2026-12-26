@@ -12,8 +12,9 @@
     const d = new Date(Date.UTC(y, month - 1, day));
     return d.getUTCFullYear() === y && d.getUTCMonth() === month - 1 && d.getUTCDate() === day;
   }
+  function validNotepad(path) { return typeof path === 'string' && /^notepads\/[\w./-]+\.txt$/i.test(path) && !path.includes('..'); }
   const events = EVENTS.filter(e => {
-    const valid = validDate(e.date) && typeof e.title === 'string' && typeof e.notepad === 'string' && /^notepads\/[\w./-]+\.txt$/i.test(e.notepad) && !e.notepad.includes('..');
+    const valid = validDate(e.date) && typeof e.title === 'string' && validNotepad(e.notepad);
     if (!valid) console.warn('Παραλείφθηκε μη έγκυρο γεγονός:', e);
     return valid;
   }).sort((a,b) => a.date.localeCompare(b.date));
@@ -21,7 +22,7 @@
   events.forEach(e => { const k = e.date.slice(0,7); if (!byMonth.has(k)) byMonth.set(k,[]); byMonth.get(k).push(e); });
   function openNote(e) {
     document.getElementById('note-title').textContent = e.title;
-    document.getElementById('note-date').textContent = e.date.split('-').reverse().join('/');
+    document.getElementById('note-date').textContent = e.date ? e.date.split('-').reverse().join('/') : '';
     frame.src = e.notepad;
     if (!dialog.open) dialog.showModal();
   }
@@ -58,4 +59,25 @@
   document.getElementById('jump').addEventListener('change',e=>document.getElementById('year-'+e.target.value).scrollIntoView({behavior:'smooth',block:'nearest',inline:'start'}));
   document.getElementById('close').addEventListener('click',()=>dialog.close());
   dialog.addEventListener('close',()=>frame.removeAttribute('src'));
+
+  // Θεματικές ενότητες, χωρίς αλλαγές στο events.js.
+  document.querySelectorAll('.nav-button').forEach(button => button.addEventListener('click', () => {
+    const section = button.dataset.section;
+    document.querySelectorAll('.site-section').forEach(panel => { panel.hidden = panel.id !== section; });
+    document.querySelectorAll('.nav-button').forEach(b => {
+      b.classList.toggle('active', b === button);
+      if (b === button) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current');
+    });
+  }));
+  ['organizations','people','topics','sources'].forEach(section => {
+    const list = document.getElementById(section+'-list');
+    (ARCHIVE[section] || []).forEach(entry => {
+      if (!validNotepad(entry.notepad)) { console.warn('Μη έγκυρη διαδρομή:',entry); return; }
+      const b = document.createElement('button'); b.type = 'button'; b.className = 'archive-card';
+      const title = document.createElement('span'); title.className = 'archive-title'; title.textContent = entry.title;
+      const detail = document.createElement('span'); detail.className = 'archive-detail'; detail.textContent = entry.detail || '';
+      b.append(title,detail); b.addEventListener('click',()=>openNote(entry)); list.append(b);
+    });
+  });
+  document.getElementById('bibliography-button').addEventListener('click', () => openNote(ARCHIVE.sources[0]));
 })();

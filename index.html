@@ -1,37 +1,18 @@
 <!doctype html>
 <html lang="el">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Ελληνικός Εμφύλιος | Ιστορικό Αρχείο</title>
-  <link rel="stylesheet" href="style.css">
-</head>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ελληνικός Εμφύλιος | Χρονογραμμή</title><link rel="stylesheet" href="style.css"></head>
 <body>
 <header><h1>Ελληνικός Εμφύλιος</h1><p>Ιστορική χρονογραμμή 1944–1949</p></header>
-<nav class="site-nav" aria-label="Κεντρική πλοήγηση">
-  <button class="nav-button active" type="button" data-section="chronology" aria-current="page">Χρονογραμμή</button>
-  <button class="nav-button" type="button" data-section="organizations">Οργανώσεις</button>
-  <button class="nav-button" type="button" data-section="people">Πρόσωπα</button>
-  <button class="nav-button" type="button" data-section="topics">Ιστορικά Θέματα</button>
-  <button class="nav-button" type="button" data-section="sources">Πηγές</button>
-</nav>
-<main>
-<section id="chronology" class="site-section" aria-label="Χρονογραμμή">
-  <div class="toolbar"><label for="jump">Μετάβαση στο έτος</label>
-    <select id="jump"><option value="1944">1944</option><option value="1945">1945</option><option value="1946">1946</option><option value="1947">1947</option><option value="1948">1948</option><option value="1949">1949</option></select>
-    <button id="bibliography-button" class="bibliography-button" type="button">Βιβλιογραφία – Ιστορικές Πηγές</button>
-  </div>
-  <div class="scroll" id="scroll" tabindex="0" aria-label="Οριζόντια χρονογραμμή"><div class="timeline" id="timeline"></div></div>
-  <p class="hint">Επίλεξε ένα γεγονός για να διαβάσεις το αρχείο σημειώσεων.</p>
-</section>
-<section id="organizations" class="site-section" hidden><h2>Οργανώσεις</h2><p class="section-intro">Αντιστασιακές και πολιτικές οργανώσεις της περιόδου.</p><div class="archive-grid" id="organizations-list"></div></section>
-<section id="people" class="site-section" hidden><h2>Πρόσωπα</h2><p class="section-intro">Βιογραφίες και ιστορικές προσωπικότητες.</p><div class="archive-grid" id="people-list"></div></section>
-<section id="topics" class="site-section" hidden><h2>Ιστορικά Θέματα</h2><p class="section-intro">Θεματικές μελέτες και ιστορικές ερμηνείες.</p><div class="archive-grid" id="topics-list"></div></section>
-<section id="sources" class="site-section" hidden><h2>Πηγές</h2><p class="section-intro">Βιβλιογραφία και ιστορική τεκμηρίωση.</p><div class="archive-grid" id="sources-list"></div></section>
-</main>
+<main><div class="toolbar"><label for="jump">Μετάβαση στο έτος</label>
+<select id="jump">
+    <option value="1944">1944</option>
+    <option value="1945">1945</option>
+    <option value="1946">1946</option>
+    <option value="1947">1947</option>
+    <option value="1948">1948</option>
+    <option value="1949">1949</option>
+</select>
+<span>Κύλιση οριζόντια για τους μήνες →</span></div><div class="scroll" id="scroll" tabindex="0" aria-label="Οριζόντια χρονογραμμή"><div class="timeline" id="timeline"></div></div><p class="hint">Επίλεξε ένα γεγονός για να διαβάσεις το αρχείο σημειώσεων.</p></main>
 <dialog id="notes"><div class="dialog-head"><div><div id="note-date" class="note-date"></div><h2 id="note-title"></h2></div><button id="close" type="button" aria-label="Κλείσιμο">✕</button></div><iframe id="note-frame" title="Κείμενο γεγονότος"></iframe><p class="note-help">Το κείμενο προέρχεται από το αντίστοιχο αρχείο .txt και δεν επεξεργάζεται εδώ.</p></dialog>
-<script src="events.js"></script>
-<script src="archive.js"></script>
-<script src="script.js"></script>
-</body>
-</html>
+<script src="events.js"></script><script src="script.js"></script>
+</body></html>
