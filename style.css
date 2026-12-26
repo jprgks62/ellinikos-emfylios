@@ -29,3 +29,31 @@ main {
 .hint {
     margin: 12px 0;
 }
+/* FOOTER - COPYRIGHT */
+.site-footer {
+    width: 100%;
+    margin-top: 30px;
+    padding: 18px 20px;
+
+    background-color: #e9e1d2;
+    border-top: 1px solid #c8bda9;
+
+    text-align: center;
+    color: #625d54;
+
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    line-height: 1.6;
+}
+.site-footer p {
+    margin: 3px 0;
+}
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+main {
+    flex: 1 0 auto;
+    min-width: 0;
+}
