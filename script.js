@@ -79,5 +79,4 @@
       b.append(title,detail); b.addEventListener('click',()=>openNote(entry)); list.append(b);
     });
   });
-  document.getElementById('bibliography-button').addEventListener('click', () => openNote(ARCHIVE.sources[0]));
 })();
