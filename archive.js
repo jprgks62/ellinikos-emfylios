@@ -29,6 +29,7 @@ const ARCHIVE = {
       notepad: 'notepads/Σοβιετική Ένωση και Ελληνικός Εμφύλιος.txt' }
   ],
   sources: [
-    { title: 'Βιβλιογραφία – Ιστορικές Πηγές', detail: 'Βιβλιογραφία της ιστοσελίδας', notepad: 'notepads/vivliografia_ellinikou_emfyliou.txt' }
+    { title: 'Βιβλιογραφία – Ιστορικές Πηγές', detail: 'Βιβλιογραφία της ιστοσελίδας',
+      notepad: 'notepads/vivliografia_ellinikou_emfyliou.txt' }
   ]
 };
