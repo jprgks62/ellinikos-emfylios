@@ -34,7 +34,7 @@ const ARCHIVE = {
       notepad: 'notepads/Σοβιετική Ένωση και Ελληνικός Εμφύλιος.txt' },
     { title: 'Λαϊκά δικαστήρια', detail: 'Δημιουργία και οργάνωση',  notepad: 'notepads/Laika_Dikastiria.txt' },
     { title: 'Η αποχή', detail: 'του ΚΚΕ από τις εκλογές του 1944',  notepad: 'notepads/Αποχή ΚΚΕ 1944.txt' },
-     { title: 'Η στάση του ΚΚΕ απέναντι στην αποχή', detail: 'αργότερα',  
+    { title: 'Η στάση του ΚΚΕ απέναντι στην αποχή', detail: 'αργότερα',  
       notepad: 'notepads/Η στάση του ΚΚΕ απέναντι στην αποχή.txt' }
   ],
   sources: [
