@@ -17,7 +17,7 @@ const EVENTS = [
  "notepads/1944-09-13_meligalas.txt"},
   { date: "1944-09-26", title: "Η Συμφωνία της Καζέρτας", notepad: "notepads/1944-09-26_symfonia_kazertas.txt" },
 
-  { date: "1944-10-09", title: "Συνάντηση Τσόρτσιλ–Στάλιν και το σημείωμα των ποσοστών", notepad: "notepads/1944-10-09_pososta_moscha.txt" },
+  { date: "1944-10-09", title: "Συνάντηση Τσόρτσιλ–Στάλιν και το σημείωμα των 'ποσοστών'", notepad: "notepads/1944-10-09_pososta_moscha.txt" },
   { date: "1944-10-12", title: "Απελευθέρωση της Αθήνας", notepad: "notepads/1944-10-12_apeleftherosi.txt" },
   { date: "1944-10-18", title: "Επιστροφή της κυβέρνησης Παπανδρέου", notepad: "notepads/1944-10-18_papandreou.txt" },
   { date: "1944-12-01", title: "Διαταγή Σκόμπι για την αποστράτευση των ανταρτικών δυνάμεων", notepad: "notepads/1944-12-01_diatagi_skompi.txt" },
