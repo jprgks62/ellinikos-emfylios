@@ -11,36 +11,38 @@ header { padding: 14px 5vw 12px; background: #e9e1d2; border-bottom: 1px solid #
 h1 { margin: 0; font-size: clamp(22px, 3vw, 30px); line-height: 1.15; }
 header p { margin: 5px 0 0; font-size: 13px; color: #625d54; }
 .site-nav { display: flex; flex-wrap: wrap; gap: 6px; padding: 9px 3vw; background: #f0e8db; border-bottom: 1px solid #c8bda9; }
-.nav-button { padding: 7px 12px; border: 1px solid #bba98e; border-radius: 7px; background: #fffaf0; color: #292923; font: 600 12px system-ui, sans-serif; cursor: pointer; }
+.nav-button { padding: 7px 12px; border: 1px solid #bba98e; border-radius: 7px; background: #fffaf0; color: #292923; font: 600 14px system-ui, sans-serif; cursor: pointer; }
 .nav-button:hover, .nav-button:focus-visible, .nav-button.active { background: #d8c9b2; border-color: #796a56; }
 main { flex: 1 1 auto; min-width: 0; padding: 12px 3vw 8px; }
-.toolbar { display: flex; align-items: center; flex-wrap: wrap; gap: 9px; margin-bottom: 10px; font: 12px system-ui, sans-serif; }
-.toolbar select { padding: 5px 8px; border: 1px solid #b7aa94; border-radius: 6px; background: white; font-size: 12px; }
+.toolbar { display: flex; align-items: center; flex-wrap: wrap; gap: 9px; margin-bottom: 10px; font: 14px system-ui, sans-serif; }
+.toolbar select { padding: 5px 8px; border: 1px solid #b7aa94; border-radius: 6px; background: white; font-size: 14px; }
 .toolbar span { margin-left: auto; color: #6e665b; }
 .bibliography-button { margin-left: 8px; padding: 7px 11px; border: 1px solid #bba98e; border-radius: 7px; background: #eee4d5; color: #29251f; font: inherit; cursor: pointer; }
 .bibliography-button:hover, .bibliography-button:focus-visible { background: #e2d2bb; }
-/* Οριζόντια κύλιση λειτουργεί, η μπάρα δεν εμφανίζεται. */
-.scroll { width: 100%; overflow-x: auto; overflow-y: hidden; padding: 8px 0; scroll-behavior: smooth; border: 1px solid #d7cdbd; border-radius: 10px; background: #faf7f1; scrollbar-width: none; -ms-overflow-style: none; }
-.scroll::-webkit-scrollbar { display: none; }
+/* Ορατή οριζόντια μπάρα κύλισης για εύκολη πλοήγηση. */
+.scroll { width: 100%; overflow-x: auto; overflow-y: hidden; padding: 8px 0 12px; scroll-behavior: smooth; border: 1px solid #d7cdbd; border-radius: 10px; background: #faf7f1; scrollbar-width: auto; scrollbar-color: #a99b87 #eee6d9; }
+.scroll::-webkit-scrollbar { height: 12px; }
+.scroll::-webkit-scrollbar-track { background: #eee6d9; border-radius: 8px; }
+.scroll::-webkit-scrollbar-thumb { background: #a99b87; border-radius: 8px; border: 2px solid #eee6d9; }
 .timeline { display: flex; align-items: flex-start; position: relative; width: max-content; min-height: 0; padding: 8px 15px 12px; }
 .timeline::before { content: ''; position: absolute; top: 49px; left: 15px; right: 15px; height: 2px; background: #706556; }
-.month { width: 145px; flex: none; position: relative; padding: 0 5px; }
-.month h3 { height: 30px; margin: 0; padding-top: 3px; font: 600 12px system-ui, sans-serif; text-align: center; }
+.month { width: 170px; flex: none; position: relative; padding: 0 5px; }
+.month h3 { height: 30px; margin: 0; padding-top: 3px; font: 600 14px system-ui, sans-serif; text-align: center; }
 .dot { width: 12px; height: 12px; margin: 6px auto 12px; border-radius: 50%; border: 3px solid #faf7f1; background: #706556; position: relative; z-index: 1; }
 .items { display: flex; flex-direction: column; gap: 5px; }
-.event { display: flex; align-items: flex-start; width: 100%; gap: 5px; padding: 6px; text-align: left; border: 1px solid #cbbda8; border-radius: 5px; background: #fffdf8; color: #292923; font: 11px/1.35 system-ui, sans-serif; cursor: pointer; }
+.event { display: flex; align-items: flex-start; width: 100%; gap: 5px; padding: 6px; text-align: left; border: 1px solid #cbbda8; border-radius: 5px; background: #fffdf8; color: #292923; font: 13px/1.4 system-ui, sans-serif; cursor: pointer; }
 .event:hover, .event:focus-visible { border-color: #655746; box-shadow: 0 0 0 2px #c8bda9; }
-.day { min-width: 17px; font-weight: 700; font-size: 11px; }
+.day { min-width: 17px; font-weight: 700; font-size: 13px; }
 .special { background: #eee6d9; border-radius: 7px; padding-bottom: 10px; }
-.hint { margin: 8px 0 4px; font-size: 12px; color: #665f55; }
+.hint { margin: 8px 0 4px; font-size: 13px; color: #665f55; }
 .site-section[hidden] { display: none; }
 .site-section > h2 { margin: 4px 0 8px; font-size: 22px; }
 .section-intro { margin: 0 0 14px; font-size: 13px; color: #625d54; }
 .archive-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 10px; }
 .archive-card { min-height: 80px; padding: 12px; border: 1px solid #cbbda8; border-radius: 7px; background: #fffdf8; color: #292923; text-align: left; cursor: pointer; }
 .archive-card:hover, .archive-card:focus-visible { border-color: #655746; box-shadow: 0 0 0 2px #c8bda9; }
-.archive-title { display: block; margin-bottom: 6px; font: 600 15px Georgia, serif; }
-.archive-detail { display: block; font: 11px/1.4 system-ui, sans-serif; color: #665f55; }
+.archive-title { display: block; margin-bottom: 6px; font: 600 17px Georgia, serif; }
+.archive-detail { display: block; font: 13px/1.4 system-ui, sans-serif; color: #665f55; }
 dialog { width: min(760px, 94vw); height: min(680px, 88vh); padding: 0; border: 1px solid #9d8d77; border-radius: 10px; background: #fffaf0; color: #292923; box-shadow: 0 20px 60px #0005; }
 dialog::backdrop { background: #1c1b19a8; }
 .dialog-head { display: flex; justify-content: space-between; gap: 16px; padding: 14px 18px; border-bottom: 1px solid #d7c9b5; }
@@ -56,10 +58,10 @@ dialog::backdrop { background: #1c1b19a8; }
   header { padding: 12px 4vw; }
   h1 { font-size: 23px; }
   .site-nav { padding: 8px 2vw; }
-  .nav-button { padding: 7px 9px; font-size: 11px; }
+  .nav-button { padding: 7px 9px; font-size: 13px; }
   main { padding: 10px 2vw; }
   .toolbar span { margin-left: 0; }
-  .month { width: 135px; }
+  .month { width: 155px; }
   .archive-grid { grid-template-columns: repeat(auto-fill, minmax(min(150px, 100%), 1fr)); }
   .site-footer { font-size: 10px; }
 }
