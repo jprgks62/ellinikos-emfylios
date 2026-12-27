@@ -13,7 +13,9 @@ const ARCHIVE = {
     { title: 'Εθνική Δράση', detail: 'Αντιστασιακή οργάνωση', notepad: 'notepads/Eθνική Δράση.txt' },
     { title: 'ΕΟΚ', detail: 'Εθνική Οργάνωση Κρήτης', notepad: 'notepads/ΕΟΚ.txt' },
     { title: 'ΥΒΕ / ΠΑΟ', detail: 'Οργανώσεις της Μακεδονίας', notepad: 'notepads/ΥΒΕ_ΠΑΟ.txt' },
-    { title: 'Οργάνωση Χ', detail: 'Οργανώσεις της Μακεδονίας', notepad: 'notepads/Οργάνωση Χ.txt' }
+    { title: 'Οργάνωση Χ', detail: 'Οργανώσεις της Μακεδονίας', notepad: 'notepads/Οργάνωση Χ.txt' },
+    { title: 'Τάγματα Ασφαλείας', detail: 'Οργανώσεις της Μακεδονίας', notepad: 'notepads/Τάγματα Ασφαλείας.txt' }, 
+    { title: 'Γερμανοτσολιάδες', detail: 'Οργανώσεις της Μακεδονίας', notepad: 'notepads/germanotsoliades.txt' }
   ],
   people: [
     { title: 'Άρης Βελουχιώτης', detail: 'Βιογραφία', notepad: 'notepads/Άρης Βελουχιώτης.txt' },
