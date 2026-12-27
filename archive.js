@@ -4,29 +4,29 @@ const ARCHIVE = {
   organizations: [
     { title: 'ΕΑΜ / ΕΛΑΣ',  detail: 'Εθνικό Απελευθερωτικό Μέτωπο – Ελληνικός Λαϊκός Απελευθερωτικός Στρατός',
       notepad: 'notepads/ΕΑΜ–ΕΛΑΣ.txt'},
-    { title: 'ΕΔΕΣ', detail: 'Αντιστασιακή οργάνωση', notepad: 'notepads/ΕΔΕΣ.txt' },
+    { title: 'ΕΔΕΣ', detail: 'Εθνικός Δημοκρατικός Ελληνικός Σύνδεσμος', notepad: 'notepads/ΕΔΕΣ.txt' },
     { title: 'ΕΚΚΑ', detail: 'Εθνική και Κοινωνική Απελευθέρωση', notepad: 'notepads/ΕΚΚΑ.txt' },
     { title: 'ΠΕΑΝ', detail: 'Πανελλήνιος Ένωσις Αγωνιζομένων Νέων', notepad: 'notepads/ΠΕΑΝ.txt' },
-    { title: 'Ρ.Α.Ν.', detail: 'Αντιστασιακή οργάνωση', notepad: 'notepads/ΡΑΝ.txt' },
+    { title: 'Ρ.Α.Ν.', detail: 'Ρωμυλία – Αυλών – Νήσοι', notepad: 'notepads/ΡΑΝ.txt' },
     { title: 'Ιερά Ταξιαρχία', detail: 'Αντιστασιακή οργάνωση', notepad: 'notepads/Ιερά Ταξιαρχία.txt' },
     { title: 'Όμηρος', detail: 'Εθνική Οργάνωση Πληροφοριών', notepad: 'notepads/Όμηρος.txt' },
     { title: 'Εθνική Δράση', detail: 'Αντιστασιακή οργάνωση', notepad: 'notepads/Eθνική Δράση.txt' },
     { title: 'ΕΟΚ', detail: 'Εθνική Οργάνωση Κρήτης', notepad: 'notepads/ΕΟΚ.txt' },
-    { title: 'ΥΒΕ / ΠΑΟ', detail: 'Οργανώσεις της Μακεδονίας', notepad: 'notepads/ΥΒΕ_ΠΑΟ.txt' },
-    { title: 'Οργάνωση Χ', detail: 'Οργανώσεις της Μακεδονίας', notepad: 'notepads/Οργάνωση Χ.txt' },
-    { title: 'Τάγματα Ασφαλείας', detail: 'Οργανώσεις της Μακεδονίας', notepad: 'notepads/Τάγματα Ασφαλείας.txt' }, 
-    { title: 'Γερμανοτσολιάδες', detail: 'Οργανώσεις της Μακεδονίας', notepad: 'notepads/germanotsoliades.txt' }
+    { title: 'ΥΒΕ / ΠΑΟ', detail: 'Υπερασπισταί Βορείου Ελλάδος', notepad: 'notepads/ΥΒΕ_ΠΑΟ.txt' },
+    { title: 'Οργάνωση Χ', detail: 'Χίτες', notepad: 'notepads/Οργάνωση Χ.txt' },
+    { title: 'Τάγματα Ασφαλείας', detail: 'Εύζωνοι Ταγμάτων Ασφαλείας', notepad: 'notepads/Τάγματα Ασφαλείας.txt' }, 
+    { title: 'Γερμανοτσολιάδες', detail: 'Γενικός όρος', notepad: 'notepads/germanotsoliades.txt' }
   ],
   people: [
-    { title: 'Άρης Βελουχιώτης', detail: 'Βιογραφία', notepad: 'notepads/Άρης Βελουχιώτης.txt' },
-    { title: 'Μάρκος Βαφειάδης', detail: 'Βιογραφία', notepad: 'notepads/Μάρκος Βαφειάδης.txt' },
-    { title: 'Δημήτριος Ψαρρός', detail: 'Βιογραφία', notepad: 'notepads/Ψαρρος.txt' },
-    { title: 'Νίκος Ζαχαριάδης', detail: 'Βιογραφία', notepad: 'notepads/Νίκος Ζαχαριάδης.txt' },
-    { title: 'Στέφανος Σαράφης', detail: 'Βιογραφία', notepad: 'notepads/Στέφανος Σαράφης.txt' },
+    { title: 'Άρης Βελουχιώτης', detail: 'Δράση στον εμφύλιο', notepad: 'notepads/Άρης Βελουχιώτης.txt' },
+    { title: 'Μάρκος Βαφειάδης', detail: 'Δράση στον εμφύλιο', notepad: 'notepads/Μάρκος Βαφειάδης.txt' },
+    { title: 'Δημήτριος Ψαρρός', detail: 'Δράση στον εμφύλιο', notepad: 'notepads/Ψαρρος.txt' },
+    { title: 'Νίκος Ζαχαριάδης', detail: 'Δράση στον εμφύλιο', notepad: 'notepads/Νίκος Ζαχαριάδης.txt' },
+    { title: 'Στέφανος Σαράφης', detail: 'Δράση στον εμφύλιο', notepad: 'notepads/Στέφανος Σαράφης.txt' },
     
-    { title: 'Γεώργιος Γρίβας', detail: 'Βιογραφία', notepad: 'notepads/Γεωργιος Γρίβας.txt' },
-    { title: 'Ναπολέων Ζέρβας', detail: 'Βιογραφία', notepad: 'notepads/Ναπολέων Ζέρβας.txt' },
-    { title: 'Αντών Τσαούς', detail: 'Βιογραφία', notepad: 'notepads/Αντων Τσαους.txt' }
+    { title: 'Γεώργιος Γρίβας', detail: 'Δράση στον εμφύλιο', notepad: 'notepads/Γεωργιος Γρίβας.txt' },
+    { title: 'Ναπολέων Ζέρβας', detail: 'Δράση στον εμφύλιο', notepad: 'notepads/Ναπολέων Ζέρβας.txt' },
+    { title: 'Αντών Τσαούς', detail: 'Δράση στον εμφύλιο', notepad: 'notepads/Αντων Τσαους.txt' }
   ],
   topics: [
     { title: 'Δοσιλογισμός', detail: 'Ο δοσιλογισμός στην Ελλάδα, 1941–1949', notepad: 'notepads/Δοσιλογισμός.txt' },
