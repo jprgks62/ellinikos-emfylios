@@ -32,7 +32,8 @@ const ARCHIVE = {
     { title: 'Δοσιλογισμός', detail: 'Ο δοσιλογισμός στην Ελλάδα, 1941–1949', notepad: 'notepads/Δοσιλογισμός.txt' },
     { title: 'Σοβιετική Ένωση και Ελληνικός Εμφύλιος 1944–1949', detail: 'Ο ρόλος και η στάση της Σοβιετικής Ένωσης ανά έτος',
       notepad: 'notepads/Σοβιετική Ένωση και Ελληνικός Εμφύλιος.txt' },
-    { title: 'Λαϊκά δικαστήρια', detail: 'Δημιουργία και οργάνωση',  notepad: 'notepads/Laika_Dikastiria.txt' }
+    { title: 'Λαϊκά δικαστήρια', detail: 'Δημιουργία και οργάνωση',  notepad: 'notepads/Laika_Dikastiria.txt' },
+    { title: 'Αποχή του ΚΚΕ', detail: 'από τις εκλογές του 1944',  notepad: 'notepads/Αποχή ΚΚΕ 1944.txt' }
   ],
   sources: [
     { title: 'Βιβλιογραφία – Ιστορικές Πηγές', detail: 'Βιβλιογραφία της ιστοσελίδας',
