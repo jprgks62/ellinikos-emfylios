@@ -10,7 +10,7 @@ const ARCHIVE = {
     { title: 'Ρ.Α.Ν.', detail: 'Αντιστασιακή οργάνωση', notepad: 'notepads/ΡΑΝ.txt' },
     { title: 'Ιερά Ταξιαρχία', detail: 'Αντιστασιακή οργάνωση', notepad: 'notepads/Ιερά Ταξιαρχία.txt' },
     { title: 'Όμηρος', detail: 'Εθνική Οργάνωση Πληροφοριών', notepad: 'notepads/Όμηρος.txt' },
-    { title: 'Εθνική Δράση', detail: 'Αντιστασιακή οργάνωση', notepad: 'notepads/Εθνική Δράση.txt' },
+    { title: 'Εθνική Δράση', detail: 'Αντιστασιακή οργάνωση', notepad: 'notepads/Eθνική Δράση.txt' },
     { title: 'ΕΟΚ', detail: 'Εθνική Οργάνωση Κρήτης', notepad: 'notepads/ΕΟΚ.txt' },
     { title: 'ΥΒΕ / ΠΑΟ', detail: 'Οργανώσεις της Μακεδονίας', notepad: 'notepads/ΥΒΕ_ΠΑΟ.txt' },
     { title: 'Οργάνωση Χ', detail: 'Οργανώσεις της Μακεδονίας', notepad: 'notepads/Οργάνωση Χ.txt' }
