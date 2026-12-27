@@ -27,12 +27,12 @@ main { flex: 1 1 auto; min-width: 0; padding: 12px 3vw 8px; }
 .timeline { display: flex; align-items: flex-start; position: relative; width: max-content; min-height: 0; padding: 8px 15px 12px; }
 .timeline::before { content: ''; position: absolute; top: 49px; left: 15px; right: 15px; height: 2px; background: #706556; }
 .month { width: 170px; flex: none; position: relative; padding: 0 5px; }
-.month h3 { height: 30px; margin: 0; padding-top: 3px; font: 600 14px system-ui, sans-serif; text-align: center; }
+.month h3 { height: 30px; margin: 0; padding-top: 3px; font: 600 15px system-ui, sans-serif; text-align: center; }
 .dot { width: 12px; height: 12px; margin: 6px auto 12px; border-radius: 50%; border: 3px solid #faf7f1; background: #706556; position: relative; z-index: 1; }
 .items { display: flex; flex-direction: column; gap: 5px; }
-.event { display: flex; align-items: flex-start; width: 100%; gap: 5px; padding: 6px; text-align: left; border: 1px solid #cbbda8; border-radius: 5px; background: #fffdf8; color: #292923; font: 13px/1.4 system-ui, sans-serif; cursor: pointer; }
+.event { display: flex; align-items: flex-start; width: 100%; gap: 5px; padding: 6px; text-align: left; border: 1px solid #cbbda8; border-radius: 5px; background: #fffdf8; color: #292923; font: 14px/1.4 system-ui, sans-serif; cursor: pointer; }
 .event:hover, .event:focus-visible { border-color: #655746; box-shadow: 0 0 0 2px #c8bda9; }
-.day { min-width: 17px; font-weight: 700; font-size: 13px; }
+.day { min-width: 17px; font-weight: 700; font-size: 14px; }
 .special { background: #eee6d9; border-radius: 7px; padding-bottom: 10px; }
 .hint { margin: 8px 0 4px; font-size: 13px; color: #665f55; }
 .site-section[hidden] { display: none; }
