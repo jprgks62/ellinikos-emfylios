@@ -21,9 +21,12 @@ const ARCHIVE = {
     { title: 'Άρης Βελουχιώτης', detail: 'Βιογραφία', notepad: 'notepads/Άρης Βελουχιώτης.txt' },
     { title: 'Μάρκος Βαφειάδης', detail: 'Βιογραφία', notepad: 'notepads/Μάρκος Βαφειάδης.txt' },
     { title: 'Δημήτριος Ψαρρός', detail: 'Βιογραφία', notepad: 'notepads/Ψαρρος.txt' },
+    { title: 'Νίκος Ζαχαριάδης', detail: 'Βιογραφία', notepad: 'notepads/Νίκος Ζαχαριάδης.txt' },
+    { title: 'Στέφανος Σαράφης', detail: 'Βιογραφία', notepad: 'notepads/Στέφανος Σαράφης.txt' },
+    
     { title: 'Αντών Τσαούς', detail: 'Βιογραφία', notepad: 'notepads/Αντων Τσαους.txt' },
-    { title: 'Γεώργιος Γρίβας', detail: 'Βιογραφία', notepad: 'notepads/Γεωργιος Γρίβας.txt' }
-
+    { title: 'Γεώργιος Γρίβας', detail: 'Βιογραφία', notepad: 'notepads/Γεωργιος Γρίβας.txt' },
+    { title: 'Ναπολέων Ζέρβας', detail: 'Βιογραφία', notepad: 'notepads/Ναπολέων Ζέρβας.txt' }
   ],
   topics: [
     { title: 'Δοσιλογισμός', detail: 'Ο δοσιλογισμός στην Ελλάδα, 1941–1949', notepad: 'notepads/Δοσιλογισμός.txt' },
